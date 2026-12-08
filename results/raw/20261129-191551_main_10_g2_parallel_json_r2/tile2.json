@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_10_g2_parallel_json_r2",
+  "grid": 2,
+  "mode": "parallel",
+  "output": "json",
+  "tile": 2,
+  "start_s": 0.02359180001076311,
+  "end_s": 23.750419400050305,
+  "latency_s": 23.72682760003954,
+  "last_attempt_s": 23.726818799972534,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1211,
+  "output_tokens": 2184,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": false,
+  "n_boxes": null,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\"boats\": [{\"box_2d\": [787, 401, 929, 448], \"label\": \"boat\"}, {\"box_2d\": [734, 318, 901, 384], \"label\": \"boat\"}, {\"box_2d\": [722, 281, 861, 332], \"label\": \"boat\"}, {\"box_2d\": [669, 199, 836, 260], \"label\": \"boat\"}, {\"box_2d\": [629, 119, 796, 180], \"label\": \"boat\"}, {\"box_2d\": [599, 41, 742, 91], \"label\": \"boat\"}, {\"box_2d\": [573, 2, 706, 61], \"label\": \"boat\"}, {\"box_2d\": [803, 441, 946, 492], \"label\": \"boat\"}, {\"box_2d\": [816, 483, 981, 542], \"label\": \"boat\"}, {\"box_2d\": [844, 524, 987, 577], \"label\": \"boat\"}, {\"box_2d\": [661, 537, 804, 591], \"label\": \"boat\"}, {\"x\": 647, \"xmin\": 506, \"ymax\": 780, \"xmax\": 553], \"label\": \"boat\"}, {\"x\": 692, \"xmin\": 571, \"ymax\": 828, \"xmax\": 628], \"label\": \"boat\"}, {\"box_2d\": [709, 618, 843, 664], \"label\": \"boat\"}, {\"x\": [890, 608, 999, 653], \"label\": \"boat\"}, {\"box_2d\": [906, 653, 999, 701], \"label\": \"boat\"}, {\"box_2d\": [773, 725, 900, 783], \"label\": \"boat\"}, {\"box_2d\": [773, 773, 922, 824], \"label\": \"boat\"}, {\"box_2d\": [947, 737, 999, 778], \"label\": \"boat\"}, {\"box_2d\": [471, 883, 597, 929], \"label\": \"boat\"}, {\"box_2d\": [447, 839, 588, 886], \"label\": \"boat\"}, {\"box_2d\": [404, 733, 502, 774], \"label\": \"boat\"}, {\"x\": 367, \"xmin\": 688, \"ymax\": 501, \"xmax\": 738], \"label\": \"boat\"}, {\"box_2d\": [347, 650, 474, 700], \"label\": \"boat\"}, {\"x\": 307, \"xmin\": 574, \"ymax\": 454, \"xmax\": 623], \"label\": \"boat\"}, {\"x\": 326, \"xmin\": 612, \"ymax\": 435, \"xmax\": 655], \"label\": \"boat\"}, {\"x\": [308, 915, 439, 967], \"label\": \"boat\"}, {\"x\": 284, \"xmin\": 879, \"ymax\": 419, \"xmax\": 928], \"label\": \"boat\"}, {\"x\": [287, 844, 401, 888], \"label\": \"boat\"}, {\"x\": [238, 802, 380, 850], \"label\": \"boat\"}, {\"box_2d\": [229, 767, 356, 814], \"label\": \"boat\"}, {\"box_2d\": [211, 726, 337, 771], \"label\": \"boat\"}, {\"box_2d\": [191, 683, 318, 734], \"label\": \"boat\"}, {\"box_2d\": [167, 647, 305, 689], \"label\": \"boat\"}, {\"x\": [151, 616, 276, 660], \"label\": \"boat\"}, {\"box_2d\": [140, 572, 260, 615], \"label\": \"boat\"}, {\"x\": [103, 537, 237, 583], \"label\": \"boat\"}, {\"box_2d\": [96, 493, 214, 537], \"label\": \"boat\"}, {\"x\": [69, 452, 203, 504], \"label\": \"boat\"}, {\"box_2d\": [248, 458, 381, 502], \"label\": \"boat\"}, {\"box_2d\": [226, 417, 360, 467], \"label\": \"boat\"}, {\"box_2d\": [206, 384, 330, 429], \"label\": \"boat\"}, {\"box_2d\": [193, 350, 331, 396], \"label\": \"boat\"}, {\"box_2d\": [167, 307, 302, 363], \"label\": \"boat\"}, {\"box_2d\": [147, 269, 287, 321], \"label\": \"boat\"}, {\"x\": [133, 231, 269, 285], \"label\": \"boat\"}, {\"box_2d\": [614, 469, 759, 521], \"label\": \"boat\"}, {\"box_2d\": [604, 427, 744, 483], \"label\": \"boat\"}, {\"x\": 580, \"x\": 387, \"label\": \"y\": 435], \"label\": \"boat\"}, {\"box_2d\": [570, 345, 706, 398], \"label\": \"boat\"}, {\"x\": [555, 314, 682, 365], \"label\": \"boat\"}, {\"box_2d\": [525, 268, 663, 328], \"label\": \"boat\"}, {\"box_2d\": [517, 208, 622, 252], \"label\": \"boat\"}, {\"box_2d\": [504, 166, 602, 207], \"label\": \"boat\"}, {\"box_2d\": [447, 118, 579, 174], \"label\": \"boat\"}, {\"box_2d\": [419, 94, 555, 142], \"label\": \"boat\"}, {\"box_2d\": [409, 53, 545, 102], \"label\": \"boat\"}, {\"box_2d\": [376, 12, 517, 66], \"label\": \"boat\"}, {\"box_2d\": [75, 115, 203, 163], \"label\": \"boat\"}, {\"box_2d\": [47, 80, 185, 133], \"label\": \"boat\"}, {\"box_2d\": [31, 46, 169, 95], \"label\": \"boat\"}, {\"box_2d\": [0, 882, 70, 922], \"label\": \"boat\"}, {\"box_2d\": [0, 913, 98, 959], \"label\": \"boat\"}, {\"box_2d\": [2, 307, 119, 355], \"label\": \"boat\"}, {\"box_2d\": [0, 265, 103, 311], \"label\": \"boat\"}, {\"box_2d\": [0, 234, 79, 276], \"label\": \"boat\"}, {\"box_2d\": [0, 186, 67, 230], \"label\": \"boat\"}, {\"box_2d\": [0, 0, 114, 21], \"label\": \"boat\"}, {\"box_2d\": [705, 238, 866, 292], \"label\": \"boat\"}]}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 2184,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1211,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 104
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 3395,
+   "traffic_type": null
+  }
+ }
+}

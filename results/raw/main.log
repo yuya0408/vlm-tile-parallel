@@ -1,0 +1,19 @@
+18 runs, seed=0
+[1/18] 3x3 parallel   schema rep1: total   22.0s  sum  137.0s  max   21.8s  429=0 err=0 parse_fail=0  boxes=274 out_tok=7627 think=None cached=None
+[2/18] 2x2 parallel   schema rep1: total   28.9s  sum   82.2s  max   28.9s  429=0 err=0 parse_fail=0  boxes=264 out_tok=7130 think=None cached=None
+[3/18] 2x2 sequential schema rep1: total   57.4s  sum   57.3s  max   20.4s  429=0 err=0 parse_fail=0  boxes=256 out_tok=6957 think=None cached=None
+[4/18] 1x1 sequential schema rep1: total   51.0s  sum   51.0s  max   51.0s  429=0 err=0 parse_fail=0  boxes=247 out_tok=6814 think=None cached=None
+[5/18] 2x2 parallel   json   rep1: total   19.8s  sum   67.2s  max   19.8s  429=0 err=0 parse_fail=4  boxes=None out_tok=6602 think=None cached=None
+[6/18] 3x3 sequential schema rep1: total   79.8s  sum   79.8s  max   12.7s  429=0 err=0 parse_fail=0  boxes=270 out_tok=7689 think=None cached=None
+[7/18] 3x3 parallel   schema rep2: total   16.7s  sum  119.1s  max   16.6s  429=0 err=0 parse_fail=0  boxes=278 out_tok=7882 think=None cached=None
+[8/18] 1x1 sequential schema rep2: total   56.9s  sum   56.9s  max   56.9s  429=0 err=0 parse_fail=0  boxes=260 out_tok=7162 think=None cached=None
+[9/18] 2x2 sequential schema rep2: total   61.3s  sum   61.3s  max   21.1s  429=0 err=0 parse_fail=0  boxes=256 out_tok=7099 think=None cached=None
+[10/18] 2x2 parallel   json   rep2: total   23.8s  sum   78.0s  max   23.7s  429=0 err=0 parse_fail=4  boxes=None out_tok=7648 think=None cached=None
+[11/18] 2x2 parallel   schema rep2: total   21.8s  sum   67.9s  max   21.8s  429=0 err=0 parse_fail=0  boxes=256 out_tok=7103 think=None cached=None
+[12/18] 3x3 sequential schema rep2: total   78.6s  sum   78.6s  max   15.8s  429=0 err=0 parse_fail=0  boxes=278 out_tok=7839 think=None cached=None
+[13/18] 2x2 parallel   json   rep3: total   24.8s  sum   69.6s  max   24.8s  429=0 err=0 parse_fail=2  boxes=87 out_tok=7318 think=None cached=None
+[14/18] 3x3 sequential schema rep3: total   78.3s  sum   78.3s  max   14.2s  429=0 err=0 parse_fail=0  boxes=262 out_tok=7318 think=None cached=None
+[15/18] 1x1 sequential schema rep3: total   55.6s  sum   55.6s  max   55.6s  429=0 err=0 parse_fail=0  boxes=252 out_tok=6935 think=None cached=None
+[16/18] 2x2 parallel   schema rep3: total   20.4s  sum   67.1s  max   20.4s  429=0 err=0 parse_fail=0  boxes=257 out_tok=7138 think=None cached=None
+[17/18] 2x2 sequential schema rep3: total   64.8s  sum   64.8s  max   21.8s  429=0 err=0 parse_fail=0  boxes=256 out_tok=7048 think=None cached=None
+[18/18] 3x3 parallel   schema rep3: total   14.1s  sum  104.1s  max   14.0s  429=0 err=0 parse_fail=0  boxes=282 out_tok=8023 think=None cached=None

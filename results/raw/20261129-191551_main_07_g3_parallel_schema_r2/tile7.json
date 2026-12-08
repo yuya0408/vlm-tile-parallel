@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_07_g3_parallel_schema_r2",
+  "grid": 3,
+  "mode": "parallel",
+  "output": "schema",
+  "tile": 7,
+  "start_s": 0.05712040001526475,
+  "end_s": 14.302307200036012,
+  "latency_s": 14.245186800020747,
+  "last_attempt_s": 14.245178899960592,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1183,
+  "output_tokens": 550,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 20,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [426, 767, 764, 881]},\n    {\"box_2d\": [396, 881, 638, 959]},\n    {\"box_2d\": [669, 807, 897, 897]},\n    {\"box_2d\": [688, 874, 952, 959]},\n    {\"box_2d\": [712, 936, 966, 1000]},\n    {\"box_2d\": [453, 936, 631, 1000]},\n    {\"box_2d\": [652, 90, 852, 172]},\n    {\"box_2d\": [657, 154, 902, 234]},\n    {\"box_2d\": [923, 113, 999, 169]},\n    {\"box_2d\": [859, 0, 997, 49]},\n    {\"box_2d\": [166, 260, 381, 326]},\n    {\"box_2d\": [206, 324, 396, 394]},\n    {\"box_2d\": [0, 373, 160, 447]},\n    {\"box_2d\": [0, 318, 131, 384]},\n    {\"box_2d\": [0, 265, 96, 327]},\n    {\"box_2d\": [0, 203, 67, 258]},\n    {\"box_2d\": [98, 100, 254, 163]},\n    {\"box_2d\": [53, 27, 254, 109]},\n    {\"box_2d\": [18, 0, 211, 52]},\n    {\"box_2d\": [0, 911, 74, 984]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 550,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1183,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 76
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1733,
+   "traffic_type": null
+  }
+ }
+}

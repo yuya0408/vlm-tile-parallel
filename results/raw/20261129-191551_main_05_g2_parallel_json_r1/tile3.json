@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_05_g2_parallel_json_r1",
+  "grid": 2,
+  "mode": "parallel",
+  "output": "json",
+  "tile": 3,
+  "start_s": 0.03759550000540912,
+  "end_s": 19.814751499914564,
+  "latency_s": 19.777155999909155,
+  "last_attempt_s": 19.77714629995171,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1213,
+  "output_tokens": 1971,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": false,
+  "n_boxes": null,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "[\n  {\"box_2d\": [780, 206, 929, 263], \"label\": \"boat\"},\n  {\"box_2d\": [788, 247, 969, 303], \"label\": \"boat\"},\n  {\"box_2d\": [814, 290, 977, 349], \"label\": \"boat\"},\n  {\"box_2d\": [834, 329, 992, 386], \"label\": \"boat\"},\n  {\"box_2d\": [857, 370, 999, 431], \"label\": \"boat\"},\n  {\"box_2d\": [887, 408, 1000, 467], \"label\": \"boat\"},\n  {\"box_2d\": [619, 179, 839, 252], \"label\": \"boat\"},\n  {\"box_2d\": [598, 257, 762, 304], \"label\": \"boat\"},\n  {\"box_2d\": [637, 289, 760, 340], \"label\": \"boat\"},\n  {\"box_2d\": [668, 365, 809, 417], \"label\": \"boat\"},\n  {\"box_2d\": [711, 405, 825, 446], \"label\": \"boat\"},\n  {\"box_2d\": [693, 437, 846, 492], \"label\": \"boat\"},\n  {\"box_2d\": [722, 480, 868, 536], \"label\": \"boat\"},\n  {\"box_2d\": [752, 513, 891, 570], \"label\": \"boat\"},\n  {\"box_2d\": [784, 557, 917, 608], \"label\": \"boat\"},\n  {\"box_2d\": [808, 599, 929, 649], \"label\": \"boat\"},\n  {\"box_2d\": [824, 636, 946, 682], \"label\": \"boat\"},\n  {\"box_2d\": [862, 713, 996, 770], \"label\": \"boat\"},\n  {\"box_2d\": [897, 750, 999, 802], \"label\": \"boat\"},\n  {\"box_2d\": [904, 788, 999, 835], \"label\": \"boat\"},\n  {\"box_2d\": [180, 275, 382, 353], \"label\": \"boat\"},\n  {\"box_2d\": [151, 355, 292, 405], \"label\": \"boat\"},\n  {\"box_2d\": [172, 395, 305, 442], \"label\": \"boat\"},\n  {\"box_2d\": [336, 357, 461, 403], \"label\": \"boat\"},\n  {\"box_2d\": [353, 391, 493, 448], \"label\": \"boat\"},\n  {\"box_2d\": [373, 431, 501, 483], \"label\": \"boat\"},\n  {\"box_2d\": [223, 473, 352, 521], \"label\": \"boat\"},\n  {\"box_2d\": [222, 511, 372, 558], \"label\": \"boat\"},\n  {\"box_2d\": [247, 538, 383, 597], \"label\": \"boat\"},\n  {\"box_2d\": [396, 469, 523, 516], \"label\": \"boat\"},\n  {\"box_2d\": [410, 513, 559, 560], \"label\": \"boat\"},\n  {\"box_2d\": [426, 546, 563, 598], \"label\": \"boat\"},\n  {\"box_2d\": [278, 589, 408, 634], \"label\": \"boat\"},\n  {\"box_2d\": [271, 629, 424, 680], \"label\": \"boat\"},\n  {\"box_2d\": [311, 663, 449, 717], \"label\": \"boat\"},\n  {\"box_2d\": [471, 622, 617, 679], \"label\": \"boat\"},\n  {\"box_2d\": [488, 659, 631, 720], \"label\": \"boat\"},\n  {\"box_2d\": [517, 699, 646, 747], \"label\": \"boat\"},\n  {\"box_2d\": [528, 738, 666, 794], \"label\": \"boat\"},\n  {\"box_2d\": [556, 781, 670, 829], \"label\": \"boat\"},\n  {\"box_2d\": [346, 739, 482, 795], \"label\": \"boat\"},\n  {\"box_2d\": [579, 809, 727, 870], \"label\": \"boat\"},\n  {\"box_2d\": [609, 856, 737, 907], \"label\": \"boat\"},\n  {\"box_2d\": [392, 822, 526, 873], \"label\": \"boat\"},\n  {\"box_2d\": [398, 855, 544, 915], \"label\": \"boat\"},\n  {\"box_2d\": [404, 903, 563, 963], \"label\": \"boat\"},\n  {\"box_2d\": [450, 929, 588, 990], \"label\": \"boat\"},\n  {\"box_2d\": [629, 931, 764, 992], \"label\": \"boat\"},\n  {\"box_2d\": [67, 900, 196, 999], \"label\": \"boat\"},\n  {\"box_2d\": [112, 946, 230, 999], \"label\": \"boat\"},\n  {\"box_2d\": [0, 36, 134, 102], \"label\": \"boat\"},\n  {\"box_2d\": [0, 631, 78, 710], \"label\": \"boat\"},\n  {\"box_2d\": [907, 452, 999, 501], \"label\": \"boat\"},\n  {\"box_2d\": [924, 497, 999, 542], \"label\": \"boat\"},\n  {\"box_2d\": [684, 973, 793, 1000], \"label\": \"boat\"},\n  {\"box_2d\": [938, 868, 999, 916], \"label\": \"boat\"},\n  {\"box_2d\": [666, 329, 790, 370], \"label\": \"boat\"},\n  {\"box_2d\": [944, 542, 1000, 584], \"label\": \"boat\"}\n]",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 1971,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1213,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 106
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 3184,
+   "traffic_type": null
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_14_g3_sequential_schema_r3",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 4,
+  "start_s": 39.33628020004835,
+  "end_s": 46.17853350006044,
+  "latency_s": 6.842253300012089,
+  "last_attempt_s": 6.842247499967925,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1185,
+  "output_tokens": 676,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 24,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [787, 921, 1000, 1000]},\n    {\"box_2d\": [316, 559, 698, 678]},\n    {\"box_2d\": [447, 369, 646, 439]},\n    {\"box_2d\": [418, 321, 609, 391]},\n    {\"box_2d\": [287, 478, 438, 538]},\n    {\"box_2d\": [217, 431, 412, 501]},\n    {\"box_2d\": [198, 375, 381, 440]},\n    {\"box_2d\": [168, 327, 354, 394]},\n    {\"box_2d\": [118, 269, 325, 336]},\n    {\"box_2d\": [108, 212, 303, 276]},\n    {\"box_2d\": [46, 114, 241, 181]},\n    {\"box_2d\": [7, 0, 194, 72]},\n    {\"box_2d\": [253, 0, 447, 60]},\n    {\"box_2d\": [281, 58, 467, 122]},\n    {\"box_2d\": [313, 102, 524, 181]},\n    {\"box_2d\": [334, 166, 514, 233]},\n    {\"box_2d\": [743, 0, 959, 35]},\n    {\"box_2d\": [784, 23, 982, 102]},\n    {\"box_2d\": [814, 82, 1000, 156]},\n    {\"box_2d\": [839, 144, 1000, 222]},\n    {\"box_2d\": [852, 203, 1000, 276]},\n    {\"box_2d\": [932, 278, 999, 334]},\n    {\"box_2d\": [919, 333, 1000, 393]},\n    {\"box_2d\": [957, 395, 1000, 452]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 676,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1185,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 78
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1861,
+   "traffic_type": null
+  }
+ }
+}

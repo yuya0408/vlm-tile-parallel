@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_01_g3_parallel_schema_r1",
+  "grid": 3,
+  "mode": "parallel",
+  "output": "schema",
+  "tile": 4,
+  "start_s": 0.14247140008956194,
+  "end_s": 10.841035500052385,
+  "latency_s": 10.698564099962823,
+  "last_attempt_s": 10.6985546000069,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1183,
+  "output_tokens": 645,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 23,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [787, 917, 1000, 1000]},\n    {\"box_2d\": [316, 555, 698, 678]},\n    {\"box_2d\": [447, 369, 646, 437]},\n    {\"box_2d\": [418, 318, 611, 391]},\n    {\"box_2d\": [337, 166, 513, 236]},\n    {\"box_2d\": [308, 103, 523, 180]},\n    {\"box_2d\": [284, 57, 467, 121]},\n    {\"box_2d\": [253, 0, 444, 61]},\n    {\"box_2d\": [48, 114, 241, 182]},\n    {\"box_2d\": [108, 209, 299, 277]},\n    {\"box_2d\": [116, 269, 323, 336]},\n    {\"box_2d\": [168, 327, 354, 393]},\n    {\"box_2d\": [200, 375, 378, 440]},\n    {\"box_2d\": [217, 431, 411, 501]},\n    {\"box_2d\": [291, 477, 443, 541]},\n    {\"box_2d\": [5, 2, 190, 71]},\n    {\"box_2d\": [744, 0, 959, 36]},\n    {\"box_2d\": [784, 21, 982, 101]},\n    {\"box_2d\": [812, 85, 999, 156]},\n    {\"box_2d\": [836, 142, 999, 221]},\n    {\"box_2d\": [850, 203, 1000, 276]},\n    {\"box_2d\": [926, 276, 999, 335]},\n    {\"box_2d\": [919, 335, 1000, 394]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 645,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1183,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 76
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1828,
+   "traffic_type": null
+  }
+ }
+}
