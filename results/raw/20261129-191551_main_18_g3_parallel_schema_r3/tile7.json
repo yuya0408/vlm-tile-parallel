@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_18_g3_parallel_schema_r3",
+  "grid": 3,
+  "mode": "parallel",
+  "output": "schema",
+  "tile": 7,
+  "start_s": 0.08416510000824928,
+  "end_s": 9.31973069999367,
+  "latency_s": 9.23556559998542,
+  "last_attempt_s": 9.235555600025691,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1186,
+  "output_tokens": 575,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 21,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [655, 93, 856, 172]},\n    {\"box_2d\": [660, 155, 911, 233]},\n    {\"box_2d\": [858, 0, 997, 49]},\n    {\"box_2d\": [926, 114, 999, 168]},\n    {\"box_2d\": [18, 0, 206, 52]},\n    {\"box_2d\": [55, 27, 252, 107]},\n    {\"box_2d\": [97, 100, 253, 163]},\n    {\"box_2d\": [170, 260, 381, 326]},\n    {\"box_2d\": [209, 325, 399, 393]},\n    {\"box_2d\": [424, 769, 768, 882]},\n    {\"box_2d\": [668, 810, 896, 896]},\n    {\"box_2d\": [689, 874, 953, 959]},\n    {\"box_2d\": [712, 939, 969, 1000]},\n    {\"box_2d\": [394, 882, 642, 959]},\n    {\"box_2d\": [454, 935, 634, 999]},\n    {\"box_2d\": [0, 912, 73, 986]},\n    {\"box_2d\": [0, 204, 73, 258]},\n    {\"box_2d\": [0, 267, 101, 325]},\n    {\"box_2d\": [0, 318, 137, 383]},\n    {\"box_2d\": [0, 372, 165, 451]},\n    {\"box_2d\": [0, 131, 38, 189]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 575,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1186,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 79
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1761,
+   "traffic_type": null
+  }
+ }
+}

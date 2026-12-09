@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_12_g3_sequential_schema_r2",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 6,
+  "start_s": 51.6411104000872,
+  "end_s": 61.588178600068204,
+  "latency_s": 9.947068199981004,
+  "last_attempt_s": 9.94706239993684,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1187,
+  "output_tokens": 1082,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 32,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\n      \"box_2d\": [62, 0, 317, 98]\n    },\n    {\n      \"box_2d\": [357, 1, 555, 93]\n    },\n    {\n      \"box_2d\": [109, 78, 321, 153]\n    },\n    {\n      \"box_2d\": [128, 142, 335, 214]\n    },\n    {\n      \"box_2d\": [390, 67, 614, 137]\n    },\n    {\n      \"box_2d\": [174, 177, 373, 262]\n    },\n    {\n      \"box_2d\": [440, 180, 694, 273]\n    },\n    {\n      \"box_2d\": [247, 247, 404, 310]\n    },\n    {\n      \"box_2d\": [273, 312, 439, 375]\n    },\n    {\n      \"box_2d\": [504, 297, 762, 390]\n    },\n    {\n      \"box_2d\": [283, 400, 492, 489]\n    },\n    {\n      \"box_2d\": [549, 348, 796, 440]\n    },\n    {\n      \"box_2d\": [326, 477, 524, 546]\n    },\n    {\n      \"box_2d\": [576, 427, 788, 498]\n    },\n    {\n      \"box_2d\": [349, 520, 545, 597]\n    },\n    {\n      \"box_2d\": [602, 477, 856, 577]\n    },\n    {\n      \"box_2d\": [366, 584, 582, 653]\n    },\n    {\n      \"box_2d\": [402, 637, 617, 723]\n    },\n    {\n      \"box_2d\": [419, 705, 638, 781]\n    },\n    {\n      \"box_2d\": [469, 756, 668, 831]\n    },\n    {\n      \"box_2d\": [489, 810, 715, 887]\n    },\n    {\n      \"box_2d\": [538, 859, 744, 944]\n    },\n    {\n      \"box_2d\": [561, 927, 762, 995]\n    },\n    {\n      \"box_2d\": [722, 725, 969, 817]\n    },\n    {\n      \"box_2d\": [759, 786, 977, 868]\n    },\n    {\n      \"box_2d\": [701, 664, 915, 739]\n    },\n    {\n      \"box_2d\": [676, 599, 893, 674]\n    },\n    {\n      \"box_2d\": [834, 909, 1000, 978]\n    },\n    {\n      \"box_2d\": [0, 863, 185, 933]\n    },\n    {\n      \"box_2d\": [0, 920, 156, 988]\n    },\n    {\n      \"box_2d\": [0, 686, 75, 743]\n    },\n    {\n      \"box_2d\": [0, 627, 49, 680]\n    }\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 1082,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1187,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 80
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 2269,
+   "traffic_type": null
+  }
+ }
+}

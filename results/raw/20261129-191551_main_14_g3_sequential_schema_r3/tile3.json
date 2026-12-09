@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_14_g3_sequential_schema_r3",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 3,
+  "start_s": 31.53189870005008,
+  "end_s": 39.33584120008163,
+  "latency_s": 7.803942500031553,
+  "last_attempt_s": 7.803937099990435,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1186,
+  "output_tokens": 791,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 28,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [753, 458, 953, 545]},\n    {\"box_2d\": [182, 839, 349, 903]},\n    {\"box_2d\": [116, 730, 318, 807]},\n    {\"box_2d\": [257, 57, 467, 137]},\n    {\"box_2d\": [725, 922, 917, 990]},\n    {\"box_2d\": [576, 116, 776, 201]},\n    {\"box_2d\": [444, 396, 658, 477]},\n    {\"box_2d\": [784, 524, 992, 597]},\n    {\"box_2d\": [807, 576, 992, 646]},\n    {\"box_2d\": [144, 785, 334, 850]},\n    {\"box_2d\": [478, 460, 680, 535]},\n    {\"box_2d\": [326, 172, 524, 257]},\n    {\"box_2d\": [198, 892, 404, 959]},\n    {\"box_2d\": [394, 279, 604, 362]},\n    {\"box_2d\": [638, 737, 821, 810]},\n    {\"box_2d\": [835, 629, 997, 699]},\n    {\"box_2d\": [691, 342, 903, 429]},\n    {\"box_2d\": [709, 856, 894, 926]},\n    {\"box_2d\": [426, 353, 620, 424]},\n    {\"box_2d\": [719, 401, 936, 483]},\n    {\"box_2d\": [316, 117, 497, 194]},\n    {\"box_2d\": [542, 67, 755, 143]},\n    {\"box_2d\": [603, 172, 805, 247]},\n    {\"box_2d\": [654, 804, 858, 876]},\n    {\"box_2d\": [602, 677, 803, 756]},\n    {\"box_2d\": [240, 10, 435, 90]},\n    {\"box_2d\": [870, 695, 998, 753]},\n    {\"box_2d\": [41, 571, 237, 640]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 791,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1186,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 79
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1977,
+   "traffic_type": null
+  }
+ }
+}

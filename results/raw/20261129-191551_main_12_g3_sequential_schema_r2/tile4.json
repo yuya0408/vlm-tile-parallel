@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_12_g3_sequential_schema_r2",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 4,
+  "start_s": 38.63510340009816,
+  "end_s": 45.290072400006466,
+  "latency_s": 6.654968999908306,
+  "last_attempt_s": 6.654963200096972,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1187,
+  "output_tokens": 641,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 24,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\"boats\": [{\"box_2d\": [784, 919, 1000, 1000]}, {\"box_2d\": [316, 558, 699, 680]}, {\"box_2d\": [447, 369, 646, 440]},\n{\"box_2d\": [419, 319, 610, 392]},\n{\"box_2d\": [294, 480, 442, 540]},\n{\"box_2d\": [215, 431, 409, 501]},\n{\"box_2d\": [198, 377, 381, 440]},\n{\"box_2d\": [166, 326, 351, 394]},\n{\"box_2d\": [116, 267, 327, 337]},\n{\"box_2d\": [105, 207, 310, 278]},\n{\"box_2d\": [334, 165, 513, 237]},\n{\"box_2d\": [308, 103, 528, 182]},\n{\"box_2d\": [284, 57, 467, 122]},\n{\"box_2d\": [254, 0, 446, 61]},\n{\"box_2d\": [48, 112, 245, 182]},\n{\"box_2d\": [9, 1, 191, 68]},\n{\"box_2d\": [737, 0, 968, 37]},\n{\"box_2d\": [784, 21, 981, 101]},\n{\"box_2d\": [811, 85, 999, 159]},\n{\"box_2d\": [839, 143, 1000, 222]},\n{\"box_2d\": [848, 203, 1000, 277]},\n{\"box_2d\": [927, 276, 1000, 332]},\n{\"box_2d\": [917, 332, 1000, 393]},\n{\"box_2d\": [957, 395, 1000, 452]}]}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 641,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1187,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 80
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1828,
+   "traffic_type": null
+  }
+ }
+}

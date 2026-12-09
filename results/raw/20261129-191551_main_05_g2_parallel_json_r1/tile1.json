@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_05_g2_parallel_json_r1",
+  "grid": 2,
+  "mode": "parallel",
+  "output": "json",
+  "tile": 1,
+  "start_s": 0.013660399941727519,
+  "end_s": 13.489205199992284,
+  "latency_s": 13.475544800050557,
+  "last_attempt_s": 13.475537599995732,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1217,
+  "output_tokens": 1189,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": false,
+  "n_boxes": null,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "[\n  {\"box_2d\": [763, 740, 866, 882], \"label\": \"boat\"},\n  {\"box_2d\": [860, 729, 952, 853], \"label\": \"boat\"},\n  {\"box_2d\": [735, 492, 836, 634], \"label\": \"boat\"},\n  {\"box_2d\": [761, 903, 874, 999], \"label\": \"boat\"},\n  {\"box_2d\": [852, 471, 990, 584], \"label\": \"boat\"},\n  {\"box_2d\": [824, 383, 966, 483], \"label\": \"boat\"},\n  {\"box_2d\": [667, 917, 759, 1000], \"label\": \"boat\"},\n  {\"box_2d\": [743, 822, 794, 882], \"label\": \"boat\"},\n  {\"box_2d\": [484, 814, 655, 999], \"label\": \"boat\"},\n  {\"box_2d\": [562, 510, 659, 633], \"label\": \"boat\"},\n  {\"box_2d\": [626, 345, 715, 485], \"label\": \"boat\"},\n  {\"box_2d\": [770, 335, 921, 458], \"label\": \"boat\"},\n  {\"box_2d\": [706, 349, 785, 465], \"label\": \"boat\"},\n  {\"box_2d\": [486, 526, 569, 634], \"label\": \"boat\"},\n  {\"box_2d\": [399, 405, 477, 539], \"label\": \"boat\"},\n  {\"box_2d\": [316, 423, 396, 553], \"label\": \"boat\"},\n  {\"box_2d\": [283, 558, 372, 663], \"label\": \"boat\"},\n  {\"box_2d\": [363, 555, 447, 672], \"label\": \"boat\"},\n  {\"box_2d\": [471, 383, 564, 518], \"label\": \"boat\"},\n  {\"box_2d\": [342, 11, 453, 62], \"label\": \"boat\"},\n  {\"box_2d\": [356, 59, 457, 98], \"label\": \"boat\"},\n  {\"box_2d\": [366, 88, 489, 137], \"label\": \"boat\"},\n  {\"box_2d\": [389, 124, 502, 172], \"label\": \"boat\"},\n  {\"box_2d\": [470, 0, 584, 32], \"label\": \"boat\"},\n  {\"box_2d\": [492, 15, 608, 64], \"label\": \"boat\"},\n  {\"box_2d\": [515, 53, 637, 95], \"label\": \"boat\"},\n  {\"box_2d\": [530, 96, 654, 134], \"label\": \"boat\"},\n  {\"box_2d\": [44, 166, 149, 206], \"label\": \"boat\"},\n  {\"box_2d\": [26, 133, 144, 174], \"label\": \"boat\"},\n  {\"box_2d\": [7, 95, 126, 138], \"label\": \"boat\"},\n  {\"box_2d\": [0, 65, 107, 109], \"label\": \"boat\"},\n  {\"box_2d\": [0, 31, 84, 75], \"label\": \"boat\"},\n  {\"box_2d\": [0, 4, 69, 40], \"label\": \"boat\"},\n  {\"box_2d\": [0, 235, 36, 266], \"label\": \"boat\"},\n  {\"box_2d\": [874, 52, 999, 119], \"label\": \"boat\"},\n  {\"box_2d\": [852, 0, 977, 30], \"label\": \"boat\"}\n]",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 1189,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1217,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 110
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 2406,
+   "traffic_type": null
+  }
+ }
+}

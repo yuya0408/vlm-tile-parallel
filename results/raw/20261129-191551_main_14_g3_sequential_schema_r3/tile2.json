@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_14_g3_sequential_schema_r3",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 2,
+  "start_s": 27.2339952000184,
+  "end_s": 31.531699900049716,
+  "latency_s": 4.297704700031318,
+  "last_attempt_s": 4.297695799963549,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1185,
+  "output_tokens": 262,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 9,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [732, 729, 977, 999]},\n    {\"box_2d\": [735, 291, 856, 447]},\n    {\"box_2d\": [852, 261, 991, 451]},\n    {\"box_2d\": [550, 335, 672, 508]},\n    {\"box_2d\": [424, 339, 563, 497]},\n    {\"box_2d\": [474, 137, 600, 329]},\n    {\"box_2d\": [601, 108, 720, 311]},\n    {\"box_2d\": [712, 75, 847, 280]},\n    {\"box_2d\": [942, 27, 999, 230]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 262,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1185,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 78
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1447,
+   "traffic_type": null
+  }
+ }
+}

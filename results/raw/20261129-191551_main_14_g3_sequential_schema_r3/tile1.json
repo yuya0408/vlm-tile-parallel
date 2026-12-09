@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_14_g3_sequential_schema_r3",
+  "grid": 3,
+  "mode": "sequential",
+  "output": "schema",
+  "tile": 1,
+  "start_s": 13.064257899997756,
+  "end_s": 27.23312560003251,
+  "latency_s": 14.168867700034752,
+  "last_attempt_s": 14.16886199999135,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1183,
+  "output_tokens": 856,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 31,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [787, 645, 981, 703]},\n    {\"box_2d\": [773, 581, 954, 640]},\n    {\"box_2d\": [735, 526, 915, 597]},\n    {\"box_2d\": [708, 477, 887, 545]},\n    {\"box_2d\": [689, 424, 863, 493]},\n    {\"box_2d\": [662, 365, 849, 436]},\n    {\"box_2d\": [587, 688, 755, 757]},\n    {\"box_2d\": [549, 634, 731, 703]},\n    {\"box_2d\": [538, 589, 689, 647]},\n    {\"box_2d\": [515, 526, 680, 592]},\n    {\"box_2d\": [448, 424, 608, 483]},\n    {\"box_2d\": [419, 372, 592, 434]},\n    {\"box_2d\": [386, 312, 571, 378]},\n    {\"box_2d\": [357, 260, 544, 326]},\n    {\"box_2d\": [591, 255, 788, 323]},\n    {\"box_2d\": [588, 201, 775, 269]},\n    {\"box_2d\": [525, 105, 685, 171]},\n    {\"box_2d\": [492, 45, 663, 108]},\n    {\"box_2d\": [468, 0, 638, 59]},\n    {\"box_2d\": [311, 152, 482, 222]},\n    {\"box_2d\": [257, 95, 455, 166]},\n    {\"box_2d\": [240, 50, 427, 117]},\n    {\"box_2d\": [60, 753, 226, 814]},\n    {\"box_2d\": [38, 700, 214, 763]},\n    {\"box_2d\": [10, 646, 192, 709]},\n    {\"box_2d\": [0, 598, 161, 661]},\n    {\"box_2d\": [0, 547, 126, 611]},\n    {\"box_2d\": [0, 505, 102, 560]},\n    {\"box_2d\": [0, 444, 89, 502]},\n    {\"box_2d\": [0, 400, 56, 448]},\n    {\"box_2d\": [0, 853, 56, 899]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 856,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1183,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 76
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 2039,
+   "traffic_type": null
+  }
+ }
+}

@@ -11,7 +11,7 @@
 記録:
   results/runs.csv   1本ごとの総時間・429の回数・トークン数の合計
   results/tiles.csv  タイルごとの開始・終了時刻、待ち時間、トークン数、枠の数
-  results/raw/       生の応答（git管理外）
+  results/raw/       生の応答（summarize.py・figures.py が読む）
 """
 
 from __future__ import annotations

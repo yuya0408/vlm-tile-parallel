@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_01_g3_parallel_schema_r1",
+  "grid": 3,
+  "mode": "parallel",
+  "output": "schema",
+  "tile": 5,
+  "start_s": 0.1595071000047028,
+  "end_s": 14.748506700037979,
+  "latency_s": 14.588999600033276,
+  "last_attempt_s": 14.588989799958654,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1185,
+  "output_tokens": 623,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": true,
+  "n_boxes": 22,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\n  \"boats\": [\n    {\"box_2d\": [756, 92, 966, 172]},\n    {\"box_2d\": [727, 34, 936, 110]},\n    {\"box_2d\": [834, 211, 1000, 285]},\n    {\"box_2d\": [834, 267, 1000, 339]},\n    {\"box_2d\": [869, 321, 1000, 401]},\n    {\"box_2d\": [916, 391, 1000, 452]},\n    {\"box_2d\": [906, 453, 1000, 521]},\n    {\"box_2d\": [611, 853, 795, 995]},\n    {\"box_2d\": [683, 921, 843, 999]},\n    {\"box_2d\": [146, 608, 301, 824]},\n    {\"box_2d\": [116, 730, 192, 825]},\n    {\"box_2d\": [287, 597, 434, 777]},\n    {\"box_2d\": [402, 451, 617, 638]},\n    {\"box_2d\": [278, 208, 490, 376]},\n    {\"box_2d\": [102, 239, 255, 451]},\n    {\"box_2d\": [239, 74, 449, 226]},\n    {\"box_2d\": [152, 2, 381, 185]},\n    {\"box_2d\": [66, 21, 179, 195]},\n    {\"box_2d\": [148, 855, 303, 1000]},\n    {\"box_2d\": [12, 883, 150, 999]},\n    {\"box_2d\": [0, 16, 80, 216]},\n    {\"box_2d\": [964, 519, 1000, 576]}\n  ]\n}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 623,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1185,
+   "prompt_tokens_details": [
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    },
+    {
+     "modality": "TEXT",
+     "token_count": 78
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 1808,
+   "traffic_type": null
+  }
+ }
+}

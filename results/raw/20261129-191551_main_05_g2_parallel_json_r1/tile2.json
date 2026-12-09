@@ -1,0 +1,50 @@
+{
+ "result": {
+  "run_id": "20261129-191551_main_05_g2_parallel_json_r1",
+  "grid": 2,
+  "mode": "parallel",
+  "output": "json",
+  "tile": 2,
+  "start_s": 0.023562099901027977,
+  "end_s": 18.483089499990456,
+  "latency_s": 18.459527400089428,
+  "last_attempt_s": 18.459515599999577,
+  "attempts": 1,
+  "n_429": 0,
+  "n_other_retry": 0,
+  "error": "",
+  "finish_reason": "FinishReason.STOP",
+  "prompt_tokens": 1212,
+  "output_tokens": 1775,
+  "thinking_tokens": null,
+  "cached_tokens": null,
+  "parse_ok": false,
+  "n_boxes": null,
+  "retry_codes": []
+ },
+ "response": {
+  "text": "{\"boats\": [{\"box_2d\": [787, 396, 936, 448], \"label\": \"boat\"}, {\"box_2d\": [700, 617, 843, 665], \"label\": \"boat\"}, {\"x\": [247, 458, 381, 502], \"label\": \"boat\"}, {\"box_2d\": [662, 537, 810, 592], \"label\": \"boat\"}, {\"box_2d\": [669, 199, 844, 259], \"label\": \"boat\"}, {\"box_2d\": [188, 680, 319, 734], \"label\": \"boat\"}, {\"box_2d\": [764, 725, 905, 786], \"label\": \"boat\"}, {\"box_2d\": [689, 568, 829, 631], \"label\": \"boat\"}, {\"box_2d\": [894, 608, 999, 655], \"label\": \"boat\"}, {\"x\": 768, \"xmin\": 771, \"ymax\": 926, \"label\": \"boat\"}, {\"x\": 303, \"xmin\": 574, \"ymax\": 456, \"xmax\": 622], \"label\": \"boat\"}, {\"box_2d\": [447, 118, 584, 175], \"label\": \"boat\"}, {\"x\": 515, \"xmin\": 208, \"ymax\": 626, \"xmax\": 251], \"label\": \"boat\"}, {\"x\": 322, \"xmin\": 612, \"ymax\": 438, \"xmax\": 656], \"label\": \"boat\"}, {\"x\": 623, \"xmin\": 120, \"ymax\": 794, \"xmax\": 182], \"label\": \"boat\"}, {\"box_2d\": [469, 882, 600, 930], \"label\": \"boat\"}, {\"box_2d\": [287, 842, 401, 889], \"label\": \"boat\"}, {\"box_2d\": [569, 345, 706, 399], \"label\": \"boat\"}, {\"x\": 361, \"xmin\": 687, \"ymax\": 501, \"xmax\": 740], \"label\": \"boat\"}, {\"x\": 164, \"xmin\": 645, \"ymax\": 305, \"xmax\": 690], \"label\": \"boat\"}, {\"box_2d\": [732, 315, 903, 384], \"label\": \"boat\"}, {\"box_2d\": [188, 349, 332, 398], \"label\": \"boat\"}, {\"box_2d\": [206, 724, 342, 772], \"label\": \"boat\"}, {\"box_2d\": [520, 266, 665, 326], \"label\": \"boat\"}, {\"box_2d\": [443, 839, 591, 885], \"label\": \"boat\"}, {\"box_2d\": [146, 266, 290, 321], \"label\": \"boat\"}, {\"box_2d\": [798, 439, 946, 494], \"label\": \"boat\"}, {\"x\": 610, \"xmin\": 464, \"ymax\": 761, \"xmax\": 521], \"label\": \"boat\"}, {\"box_2d\": [223, 417, 362, 467], \"label\": \"boat\"}, {\"box_2d\": [130, 227, 271, 285], \"label\": \"boat\"}, {\"box_2d\": [904, 650, 999, 701], \"label\": \"boat\"}, {\"x\": [235, 799, 378, 850], \"label\": \"boat\"}, {\"box\": [645, 502, 781, 554], \"label\": \"boat\"}, {\"box_2d\": [811, 482, 982, 546], \"label\": \"boat\"}, {\"box_2d\": [149, 614, 276, 660], \"label\": \"boat\"}, {\"x\": 164, \"x\": 305, \"label\": \"boat\"}, {\"box_2d\": [403, 731, 506, 777], \"label\": \"boat\"}, {\"x\": [602, 426, 746, 483], \"label\": \"boat\"}, {\"x\": 139, \"y\": 571, 260, 617], \"label\": \"boat\"}, {\"box_2d\": [66, 452, 203, 505], \"label\": \"boat\"}, {\"box\": [343, 649, 477, 700], \"label\": \"boat\"}, {\"box_2d\": [103, 536, 240, 584], \"label\": \"boat\"}, {\"box_2d\": [719, 281, 860, 335], \"label\": \"boat\"}, {\"box_2d\": [841, 523, 987, 579], \"label\": \"boat\"}, {\"box_2d\": [92, 491, 214, 539], \"label\": \"boat\"}, {\"box_2d\": [550, 314, 683, 366], \"label\": \"boat\"}, {\"box_2d\": [283, 878, 420, 930], \"label\": \"boat\"}, {\"box_2d\": [305, 912, 440, 969], \"label\": \"boat\"}, {\"box_2d\": [226, 764, 362, 815], \"label\": \"boat\"}, {\"box_2d\": [418, 92, 557, 142], \"label\": \"boat\"}, {\"box_2d\": [72, 116, 204, 166], \"label\": \"boat\"}, {\"box_2d\": [576, 388, 722, 437], \"label\": \"boat\"}, {\"box_2d\": [696, 235, 870, 294], \"label\": \"boat\"}, {\"box_2d\": [203, 383, 334, 431], \"label\": \"boat\"}, {\"box_2d\": [497, 166, 604, 208], \"label\": \"boat\"}]}",
+  "usage": {
+   "cache_tokens_details": null,
+   "cached_content_token_count": null,
+   "candidates_token_count": 1775,
+   "candidates_tokens_details": null,
+   "prompt_token_count": 1212,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 105
+    },
+    {
+     "modality": "IMAGE",
+     "token_count": 1107
+    }
+   ],
+   "thoughts_token_count": null,
+   "tool_use_prompt_token_count": null,
+   "tool_use_prompt_tokens_details": null,
+   "total_token_count": 2987,
+   "traffic_type": null
+  }
+ }
+}
