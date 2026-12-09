@@ -131,7 +131,7 @@ class TileResult:
 
 
 async def call_tile(client: genai.Client, tile: bytes, output: str, res: TileResult, t0: float) -> dict | None:
-    # 先頭に毎回違う文字列を置き、暗黙のキャッシュが当たらないようにする（実務では毎回新しい画像のため）
+    # 先頭に毎回違う文字列を置き、暗黙のキャッシュが当たらないようにする（実際の利用では画像が毎回変わり、キャッシュは当たらないため）
     contents = [
         f"Request id: {uuid.uuid4().hex}",
         types.Part.from_bytes(data=tile, mime_type="image/jpeg"),
