@@ -37,7 +37,7 @@ scale = W_OUT / W
 small = img.resize((W_OUT, round(H * scale)), Image.LANCZOS)
 small.save(out / "fig1_marina.jpg", quality=85)
 font = ImageFont.truetype(args.font, 40)
-font_s = ImageFont.truetype(args.font, 30)
+font_l = ImageFont.truetype(args.font, 64)
 
 
 def edges(grid, n):
@@ -81,8 +81,12 @@ for k in range(9):
         d.rectangle(box, outline=(255, 40, 40), width=2)
     res = rec["result"]
     labels.append((k, len(boats), res["latency_s"], res["output_tokens"]))
-    d.text((x0 * scale + 10, y0 * scale + 6), f"{len(boats)}個 {res['latency_s']:.1f}秒",
-           fill="white", font=font_s, stroke_width=3, stroke_fill="black")
+    # 記事の幅（約700px）に縮めても読めるよう、大きめの文字を黒い下地に置く
+    pos = (x0 * scale + 8, y0 * scale + 8)
+    text = f"{len(boats)}個 {res['latency_s']:.1f}秒"
+    l, t, r_, b_ = d.textbbox(pos, text, font=font_l)
+    d.rectangle((l - 8, t - 8, r_ + 8, b_ + 8), fill="black")
+    d.text(pos, text, fill="white", font=font_l)
 boxed.save(out / "fig3_boxes.jpg", quality=85)
 print("tile, boxes, latency, out_tokens")
 for row in labels:
