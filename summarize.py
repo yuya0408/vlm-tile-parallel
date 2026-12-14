@@ -31,7 +31,7 @@ LABELS = {
     ("2", "parallel", "schema"): "2x2・並列",
     ("3", "sequential", "schema"): "3x3・逐次",
     ("3", "parallel", "schema"): "3x3・並列",
-    ("2", "parallel", "json"): "2x2・並列・JSONモード",
+    ("2", "parallel", "json"): "2x2・並列・プロンプトで指定",
 }
 
 
@@ -64,7 +64,7 @@ def main() -> None:
 
     # 待ち時間
     out += [
-        "## 待ち時間（スキーマ固定）",
+        "## 待ち時間（構造化出力）",
         "",
         "| 条件 | 総時間 | 平均 | タイルの合計（平均） | 一番遅い1枚（平均） | 枠の数 | 出力トークン（平均） | 429 |",
         "|---|---|---|---|---|---|---|---|",
@@ -91,8 +91,8 @@ def main() -> None:
         out.append(f"- {g}x{g}: 逐次÷並列 = {seq / par:.1f}倍、分割なし÷並列 = {base / par:.1f}倍")
     out.append("")
 
-    # タイルごと（スキーマ固定の分割あり）: 待ち時間は船の数（出力の長さ）で決まる
-    out += ["## タイルごとの平均（スキーマ固定）", "", "| 分割 | タイル | 待ち時間 | 枠の数 | 出力トークン |", "|---|---|---|---|---|"]
+    # タイルごと（構造化出力の分割あり）: 待ち時間は船の数（出力の長さ）で決まる
+    out += ["## タイルごとの平均（構造化出力）", "", "| 分割 | タイル | 待ち時間 | 枠の数 | 出力トークン |", "|---|---|---|---|---|"]
     per_tile: dict[tuple, list[dict]] = defaultdict(list)
     for t in tiles:
         if t["output"] == "schema" and t["grid"] in ("2", "3"):
@@ -106,7 +106,7 @@ def main() -> None:
 
     # 構造化出力
     out += ["## 構造化出力（2x2・並列）", "", "| 出力形式 | 呼び出し | 正しい形 | JSONとして壊れた | JSONだが形が違う |", "|---|---|---|---|---|"]
-    for output, label in (("schema", "スキーマ固定"), ("json", "JSONモード")):
+    for output, label in (("schema", "構造化出力"), ("json", "プロンプトで指定")):
         counts: dict[str, int] = defaultdict(int)
         for r in by_cond[("2", "parallel", output)]:
             for f in sorted((RAW / r["run_id"]).glob("tile*.json")):
